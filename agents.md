@@ -47,6 +47,26 @@ One click, the same sign-in:
 <Button href="https://vscode.dev/redirect/mcp/install?name=lobstr&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.lobstr.io%2Fv2%2Fmcp%22%7D">Add to VS Code</Button>
 
 </Tab>
+<Tab title="Grok">
+
+The plugin: you sign in to lobstr.io when Grok connects, no key to copy:
+
+```bash
+grok plugin install lobstrio/lobstr-mcp#grok-plugin --trust
+```
+
+Then `/mcps`, pick lobstr-io and press `i` to sign in.
+
+</Tab>
+<Tab title="Hermes">
+
+One command, and Hermes opens lobstr.io's sign-in:
+
+```bash
+hermes mcp add lobstr-io --url "https://api.lobstr.io/v2/mcp?login=1" --auth oauth
+```
+
+</Tab>
 <Tab title="Any MCP client">
 
 ```json
@@ -70,6 +90,8 @@ Claude, ChatGPT and any client that takes a URL (a custom connector): the URL al
 ```text
 https://api.lobstr.io/v2/mcp
 ```
+
+A client that signs in only when it connects (Hermes, Grok): add `?login=1`, and lobstr.io asks for the sign-in at once.
 
 </Tab>
 </Tabs>
