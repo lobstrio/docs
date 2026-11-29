@@ -69,6 +69,16 @@ hermes mcp add lobstr-io --url "https://api.lobstr.io/v2/mcp?login=1" --auth oau
 </Tab>
 <Tab title="Any MCP client">
 
+The URL alone, and you sign in to lobstr.io when it asks: Claude, ChatGPT and any client that takes a URL (a custom connector).
+
+```text
+https://api.lobstr.io/v2/mcp
+```
+
+A client that signs in only when it connects (Hermes, Grok): add `?login=1`, and lobstr.io asks for the sign-in at once.
+
+Or with your API key, in any client that reads `mcpServers`:
+
 ```json
 {
   "mcpServers": {
@@ -81,17 +91,6 @@ hermes mcp add lobstr-io --url "https://api.lobstr.io/v2/mcp?login=1" --auth oau
   }
 }
 ```
-
-</Tab>
-<Tab title="A URL only">
-
-Claude, ChatGPT and any client that takes a URL (a custom connector): the URL alone, and you sign in to lobstr.io when it asks.
-
-```text
-https://api.lobstr.io/v2/mcp
-```
-
-A client that signs in only when it connects (Hermes, Grok): add `?login=1`, and lobstr.io asks for the sign-in at once.
 
 </Tab>
 </Tabs>
