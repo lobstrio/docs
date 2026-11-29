@@ -33,6 +33,20 @@ gemini extensions install https://github.com/lobstrio/lobstr-mcp
 ```
 
 </Tab>
+<Tab title="Cursor">
+
+One click, and you sign in to lobstr.io when a tool needs your account:
+
+<Button href="https://cursor.com/en/install-mcp?name=lobstr&config=eyJ1cmwiOiJodHRwczovL2FwaS5sb2JzdHIuaW8vdjIvbWNwIn0%3D">Add to Cursor</Button>
+
+</Tab>
+<Tab title="VS Code">
+
+One click, the same sign-in:
+
+<Button href="https://vscode.dev/redirect/mcp/install?name=lobstr&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.lobstr.io%2Fv2%2Fmcp%22%7D">Add to VS Code</Button>
+
+</Tab>
 <Tab title="Any MCP client">
 
 ```json
