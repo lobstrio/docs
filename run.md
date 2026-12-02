@@ -85,7 +85,7 @@ The envelope first, the records last, in `results`. A real answer, shortened: it
     "limit": 2
   },
   "cost": {
-    "credits": 4
+    "credits": 1
   },
   "duration_ms": 1176,
   "request_id": "req_7jnlgmgf7ng35bvwdltexonqsm",

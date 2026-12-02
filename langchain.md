@@ -27,7 +27,7 @@ answer = agent.invoke({"messages": [{"role": "user", "content": question}]})
 print(answer["messages"][-1].content)
 ```
 
-The agent makes one Google Maps search: 20 credits.
+The agent makes one Google Maps search: 1 credit.
 
 ## The tools
 
