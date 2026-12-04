@@ -124,6 +124,28 @@ What went wrong or what you need, to lobstr.io's team: an error that does not ex
 
 They go through the API itself: an agent gets the same answers, errors and prices as your code. Listing the tools needs no key.
 
+## Add the skill
+
+Agents that read skills get the whole API from lobstr.io's skill, [docs.lobstr.io/skill.md](https://docs.lobstr.io/skill.md): how to find an operation, run it, follow its pages and keep your key secret. It needs your API key, not the MCP server.
+
+In OpenClaw, from ClawHub:
+
+```bash
+openclaw skills install @lobstrio/lobstr-io
+```
+
+Then your key, in `~/.openclaw/openclaw.json` or as `LOBSTR_API_KEY`:
+
+```json
+{
+  "skills": {
+    "entries": {
+      "lobstr-io": { "apiKey": "YOUR_API_KEY" }
+    }
+  }
+}
+```
+
 ## Agent frameworks
 
 The same tools for an agent written in code, from the [SDKs](/sdks#agent-frameworks): `LobstrToolkit` for [LangChain](/langchain), `lobstr_tools` for [CrewAI](/crewai), `lobstrTools` for the [Vercel AI SDK](/ai-sdk). Agents that use them, end to end: [lobstrio/examples](https://github.com/lobstrio/examples).
