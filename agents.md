@@ -142,6 +142,12 @@ They go through the API itself: an agent gets the same answers, errors and price
 
 Agents that read skills get the whole API from lobstr.io's skill, [docs.lobstr.io/skill.md](https://docs.lobstr.io/skill.md): how to find an operation, run it, follow its pages and keep your key secret. It needs your API key, not the MCP server.
 
+In Claude Code, Codex, Cursor and the other agents that read skills, from [skills.sh](https://skills.sh/lobstrio/lobstr-mcp/lobstr-io):
+
+```bash
+npx skills add lobstrio/lobstr-mcp
+```
+
 In OpenClaw, from ClawHub:
 
 ```bash
