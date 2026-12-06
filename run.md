@@ -44,7 +44,7 @@ Makes a retry safe: 1 to 255 printable characters, a UUID for instance. See [Ret
 
 ## The answer
 
-The envelope first, the records last, in `results`. A real answer, shortened: its cursor and the review id cut, one of its two reviews, its `balance` (the credits left) left out:
+The envelope first, the records last, in `results`. A real answer, shortened: its review id cut, one of its two reviews, its `balance` (the credits left) left out:
 
 ```json
 {
@@ -76,7 +76,7 @@ The envelope first, the records last, in `results`. A real answer, shortened: it
       "place": "ChIJCar0f49ZwokR6ozLV-dHNTE",
       "sort": "newest",
       "language": "en",
-      "cursor": "gAAAAABrCFL6TJJm0YaD4o…"
+      "cursor": "cur_i22cwqrjzv5dtrle46alwzs2rppe7x3seadq"
     },
     "fields": [
       "rating",

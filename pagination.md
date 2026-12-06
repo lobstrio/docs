@@ -15,7 +15,7 @@ A search or a list answers one page of the site, as the site shows it: 20 places
       "place": "ChIJCar0f49ZwokR6ozLV-dHNTE",
       "sort": "newest",
       "language": "en",
-      "cursor": "gAAAAABrCFL6TJJm0YaD4o…"
+      "cursor": "cur_i22cwqrjzv5dtrle46alwzs2rppe7x3seadq"
     }
   }
 }
@@ -79,7 +79,7 @@ Stop when you have enough: each page is a call, at the operation's price. A page
 
 ## The cursor
 
-`cursor` is opaque: it holds where the site's own paging stands, sealed. It only goes on with the search it came from: changed options answer [`invalid_cursor`](/errors#invalid_cursor). Leave it out to start again at the first page.
+`cursor` is opaque: 40 characters that name where the site's own paging stands, kept on our side for a day. It only goes on with the search it came from: changed options, or a cursor more than a day old, answer [`invalid_cursor`](/errors#invalid_cursor). Leave it out to start again at the first page.
 
 ## With `limit`
 
