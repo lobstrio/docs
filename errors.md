@@ -143,6 +143,17 @@ The message is empty, or `operation` or `run` is not an id: `param` names the fi
 The message could not be kept just now: send it again in a minute.
 </ErrorCode>
 
+## The MCP server
+
+When a tool of `https://api.lobstr.io/v2/mcp` needs your account ([Agents](/agents)), this object comes in a JSON-RPC error's `data`:
+
+<ErrorCode code="authentication_required" status="401">
+The tool runs on your account (`run_operation`, `get_balance`, `send_feedback`): sign in to lobstr.io when your client asks, or send your API key as `Authorization: Bearer <key>`.
+</ErrorCode>
+<ErrorCode code="invalid_token" status="401">
+The sign-in has expired or the key is not valid: sign in again, or send a valid API key.
+</ErrorCode>
+
 ## An operation's own
 
 Each operation lists its errors on its page; here they all are, each once.
