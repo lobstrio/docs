@@ -30,7 +30,8 @@
             "feedback",
             "langchain",
             "crewai",
-            "ai-sdk"
+            "ai-sdk",
+            "dify"
           ]
         },
         {

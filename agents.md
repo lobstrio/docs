@@ -170,6 +170,8 @@ Then your key, in `~/.openclaw/openclaw.json` or as `LOBSTR_API_KEY`:
 
 The same tools for an agent written in code, from the [SDKs](/sdks#agent-frameworks): `LobstrToolkit` for [LangChain](/langchain), `lobstr_tools` for [CrewAI](/crewai), `lobstrTools` for the [Vercel AI SDK](/ai-sdk). Agents that use them, end to end: [lobstrio/examples](https://github.com/lobstrio/examples).
 
+Without code, in [Dify](/dify): the lobstr.io plugin from the Dify Marketplace, for an agent or a step of a workflow.
+
 ## For agents that read
 
 - [lobstr.io/llms.txt](https://www.lobstr.io/llms.txt): lobstr.io in one page, every operation with its price.
