@@ -1,5 +1,6 @@
 ---
 title: Agents
+sidebarTitle: MCP server
 description: The MCP server gives Claude, ChatGPT, Cursor or any MCP client the whole API in five tools. Every page is also there in Markdown.
 ---
 
