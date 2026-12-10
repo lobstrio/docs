@@ -82,6 +82,9 @@ Something broke on our side: retry, and quote the `request_id` if it happens aga
 <ErrorCode code="balance_unavailable" status="503" retryable>
 Your balance could not be read: nothing ran, retry in a few seconds.
 </ErrorCode>
+<ErrorCode code="user_unavailable" status="503" retryable>
+`GET /v2/me` could not read your account just now: retry in a few seconds.
+</ErrorCode>
 <ErrorCode code="accounts_unavailable" status="503" retryable>
 Your connected accounts could not be read: nothing ran, retry in a few seconds.
 </ErrorCode>

@@ -1,4 +1,5 @@
 [
+  {"date": "2026-12-10", "tag": "New", "title": "Whose key it is", "text": "`GET /v2/me` says the account a key belongs to: its id (`usr_...`) and its email. Free; an integration names its connection after it.", "href": "/reference/me"},
   {"date": "2026-11-26", "tag": "New", "title": "The SDKs", "text": "`lobstrio` on [PyPI](https://pypi.org/project/lobstrio/) and [npm](https://www.npmjs.com/package/lobstrio): a typed method for each operation, every page in one loop, retries never charged twice, and a `lobstr` command. Their calls are `via` `sdk` in `GET /v2/runs`.", "href": "/reference/runs"},
   {"date": "2026-11-25", "tag": "New", "title": "Feedback", "text": "`POST /v2/feedback` and the MCP tool `send_feedback`: what went wrong or what you need, to the team that builds the operations, from the session where it happened. Free.", "href": "/feedback"},
   {"date": "2026-11-17", "tag": "Improved", "title": "The OpenAPI lists every route", "text": "`/v2/accounts` and `/v2/runs` join `/v2/openapi.json`, with their objects and the balance's.", "href": "/reference/accounts"},

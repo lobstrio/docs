@@ -12,6 +12,14 @@ curl https://api.lobstr.io/v2/balance \
 
 `Token <key>`, the form of the v1 API, works too: the same key serves both.
 
+## Whose key it is
+
+`GET /v2/me` says the account the key belongs to, free:
+
+```json
+{"object": "user", "id": "usr_...", "email": "you@example.com"}
+```
+
 ## What needs no key
 
 The catalog, the OpenAPI file and the Markdown pages are public: `GET /v2/catalog`, `/v2/catalog/{source}/{resource}/{verb}` and its status, `/v2/catalog.md`, `/v2/openapi.json`.
