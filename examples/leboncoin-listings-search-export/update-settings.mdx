@@ -26,7 +26,7 @@ Set these parameters in the `params` object:
 | **max_results** | integer | unlimited | Maximum number of listings to collect per task |
 | **max_unique_results_per_run** | integer | unlimited | Maximum unique results across all tasks in the run |
 | **online_shop** | boolean | false | Extract the seller's shop URL (incurs extra requests per listing) |
-| **fetch_since** | string | null | Stop scraping when items older than this threshold are reached (based on `last_publication_date`). Use a relative duration (24h, 7d, 2w) or an absolute date (YYYY-MM-DD HH:MM:SS) |
+| **fetch_since** | string | null | Stop scraping when items older than this threshold are reached (based on `last_publication_date`). Use a relative duration (30m, 24h, 7d, 2w) or an absolute date (YYYY-MM-DD HH:MM:SS). Minutes are `15m`, `30m` or `45m`. A duration counts back from the start of the run |
 | **fetch_since_timezone** | string | null | Timezone for interpreting an absolute `fetch_since` date (e.g. `Europe/Paris`). Only applies when `fetch_since` is an absolute date — ignored for relative values like `24h` or `7d`. See [supported timezones](/docs/timezones). |
 
 ## Squid Settings
@@ -42,7 +42,7 @@ Configure general squid settings:
 | **no_line_breaks** | boolean | Remove line breaks from results |
 
 <Tip>
-  Use `fetch_since: 1h` to monitor new listings in near real-time.
+  Use `fetch_since: 15m` and launch the squid every 15 minutes to get new listings within minutes. A search takes a bit more than a minute: keep a run shorter than its window (15 minutes at concurrency 8: about 90 searches).
 </Tip>
 
 <Note>

@@ -1,0 +1,16 @@
+---
+title: "December 16, 2026"
+description: "Leboncoin searches: Newer than takes 15, 30 or 45 minutes"
+---
+
+<Update label="December 16, 2026" description="Leboncoin searches: Newer than takes 15, 30 or 45 minutes">
+
+## New
+
+**Leboncoin Listings Search Export and Leboncoin Listings & Phone Search Export: Newer than in minutes**
+
+`fetch_since` takes `15m`, `30m` and `45m` on the two Leboncoin search scrapers, next to hours, days, weeks and a date: a squid launched every 15 minutes collects the listings of the last 15 minutes, where the shortest window was an hour. A duration counts back from the start of the run, and the search must be sorted by most recent, as for any Newer than. Another minute count is refused with a 400 `InvalidParamType` that lists the three; the other scrapers do not take minutes. In the app, it is **Newer than**, unit **minutes**. See [Leboncoin Listings Search Export](/examples/leboncoin-listings-search-export/update-settings) and [Leboncoin Listings & Phone Search Export](/examples/leboncoin-iter-listings-with-phone/update-settings).
+
+A search takes a bit more than a minute: keep a run shorter than its window (15 minutes at concurrency 8: about 90 searches), with more concurrency or fewer searches per squid.
+
+</Update>
