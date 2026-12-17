@@ -28,7 +28,7 @@ curl https://api.lobstr.io/v2/accounts \
 ```
 
 <ParamField body="site" type="string" required>
-`x`, `leboncoin` or `sales_navigator`: the sites an operation needs an account for.
+<AccountSites />: the sites an operation needs an account for.
 </ParamField>
 <ParamField body="cookies" type="object | object[]" required>
 The site's cookies, as `{name: value}` or a cookie editor's list of `{name, value, domain}`.
