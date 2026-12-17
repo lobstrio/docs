@@ -37,7 +37,7 @@ A bank that wanted 3-D Secure declined the payment instead of asking for it, and
 
 **Reddit Scraper: post URLs without their slug, and fewer runs in error**
 
-A post URL without its slug returned 0 rows since early November: it is loaded through its short address again. A busy answer (429) or a proxy failure on a post's comments is tried again, then pauses the run, instead of ending it in error; Reddit's checks are passed through a fresh session. See [Reddit Scraper](/examples/reddit-scraper/add-tasks).
+A post URL without its slug returned 0 rows since early November: it is loaded through its short address again. A busy answer or a network failure on a post's comments is tried again, then pauses the run, instead of ending it in error. See [Reddit Scraper](/examples/reddit-scraper/add-tasks).
 
 **Instagram Followers Scraper: a locked or suspended account**
 
@@ -49,7 +49,7 @@ The run failed with 0 results; the search is now asked again, up to three times.
 
 **Yellow Pages: an empty first page is checked again**
 
-Yellow Pages can answer a suspected bot with an empty page of results, and the task ended with 0 results. An empty first page is now asked again from another exit, and only believed when it comes back empty again.
+Yellow Pages sometimes answers with an empty page of results, and the task ended with 0 results. An empty first page is now asked again, and only believed when it comes back empty again.
 
 **Leboncoin Messages Reader: Leboncoin's notices left out**
 

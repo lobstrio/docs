@@ -14,7 +14,7 @@ description: "API updates shipped August 4, 2026"
 - **Instagram Profile: famous public profiles skipped** — resolved an issue where high-follower public profiles were being incorrectly skipped during scraping.
 - **Sales Navigator Companies: deleted list handling** — the scraper no longer crashes the entire run when a custom list has been deleted; it logs the error and continues with remaining tasks.
 - **SeLoger: new listing route** — added support for a new `/annonce/` URL format that was returning errors on recent listing pages.
-- **TripAdvisor Restaurants: IP block** — resolved an IP-block error affecting TripAdvisor restaurant scraping runs.
-- **Google Maps Reviews: proxy rotation on rate limits** — the scraper now rotates proxy on place-fetch rate limits and retries on 500 server errors, reducing failed runs on high-volume review jobs.
+- **TripAdvisor Restaurants: refused requests** — resolved an error that made TripAdvisor restaurant scraping runs fail.
+- **Google Maps Reviews: fewer failed runs on large review jobs** — a place page that fails to load, or that Google answers with a server error, is now tried again, reducing failed runs on high-volume review jobs.
 
 </Update>

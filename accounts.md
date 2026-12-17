@@ -57,7 +57,7 @@ The site checks the cookies at once, and the account is kept only once the site 
 
 Pass its id as the operation's `account` option. Left out, the first of your accounts on that site with a free slot takes the call.
 
-Every call of an account goes out from an IP of its country, kept for a while and never shared with another account at the same time: a session used from elsewhere looks stolen to the site. Its cookies are encrypted, never answered and never logged.
+Every call of an account is made from its country. Its cookies are encrypted, never answered and never logged.
 
 ## Its status
 

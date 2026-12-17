@@ -47,7 +47,7 @@ A new `collect_not_recommended_reviews` toggle collects the reviews Yelp hides u
 - `post_type` used to advertise `link`, `self`, `image`, `video` — values Reddit's search does not actually accept. The scraper silently returned every post, whatever the filter said. The allowed set is now `any`, `image`, `video`, wired to Reddit's real media tabs, and the docs match. See [update-settings](/examples/reddit-scraper/update-settings).
 - Comment search (`search_comments: true`, or any task URL carrying `type=comments`) used to return 0 rows because Reddit stopped emitting the `data-testid="search-sdui-comment"` selector the scraper looked for. The selector has been updated and comment searches return rows again.
 - Comment rows now report the comment's own URL and score, not the parent post's.
-- Search continuation pages that answer 429 no longer crash the run — the run pauses and resumes on a fresh proxy instead.
+- Search continuation pages Reddit refuses no longer crash the run — the run pauses and resumes instead.
 
 **Instagram Search & Hashtags Scraper — real web keyword search**
 
@@ -56,11 +56,11 @@ The hashtag scraper now hits the same GraphQL keyword search Instagram's own web
 **YouTube Search Scraper — reliability**
 
 - Tasks created since 2026-09-22 returned 0 rows on every input after the task-input rename. The renamed input is now read correctly, old `url` tasks keep working, and an empty input is refused up front with a `wrong_input` error instead of a silent 0-row success.
-- A broken connection while saving a page (`IncompleteRead`, `ChunkedEncodingError`) no longer ends the run in ERROR. Network errors, 429s and 5xx switch to a fresh proxy, YouTube is checked before pausing, both YouTube page layouts are parsed, and dates are returned in UTC.
+- A broken connection while saving a page (`IncompleteRead`, `ChunkedEncodingError`) no longer ends the run in ERROR. Network errors and refused or failed answers are tried again, YouTube is checked before pausing, both YouTube page layouts are parsed, and dates are returned in UTC.
 
 **Yellow Pages US Scraper — no more long pauses**
 
-Yellow Pages runs used to pause for hours on 403 errors, retrying every 30 minutes with zero results. They now go through, with a retry budget, an overall deadline per page, and a circuit breaker on the detail step.
+Yellow Pages runs used to pause for hours when Yellow Pages refused requests, retrying every 30 minutes with zero results. They now go through, with a retry budget, an overall deadline per page, and a circuit breaker on the detail step.
 
 **Google Maps Leads Scraper — email extraction and verification**
 
@@ -85,7 +85,7 @@ Nine scrapers had their squid form audited. Notable changes:
 
 ## Fixed
 
-- **SeLoger Search Export** — a 502 on `classifiedList` pagination no longer hammers the same dead proxy in a retry loop.
+- **SeLoger Search Export** — a server error on a page of results no longer sends the run into a retry loop.
 - **AutoScout24 Listings Scraper** — the `fetch_since` date filter actually limits results now; a transient dealer-profile failure no longer poisons that dealer for the whole run; a detail page without a price rating no longer blanks the one carried by the search card; search pages are paced ~3s apart instead of ~13s; runs no longer crash when the total page count is unknown (missing `has_next_page`).
 - **TikTok Hashtag Scraper** — a transient "no items returned" from the bridge task now retries instead of failing the whole task.
 - **YouTube Channel Scraper** — the API attributes endpoint now describes the sub-fields of the `videos`, `shorts`, `streams`, `playlists` and `comments` JSON columns.

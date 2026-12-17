@@ -16,9 +16,9 @@ description: "API updates shipped May 26, 2026"
 ### Fixed
 - **Instagram Post Comments: duplicate results** — comments were occasionally returned multiple times in the same run. Fixed.
 - **ParuVendu: pagination beyond page 5** — pages 6 and beyond were returning 404 errors. Fixed by appending the required `allp=1` parameter to paginated URLs.
-- **Immoweb: XSRF token lost on proxy rotation** — session token was invalidated after proxy switches, causing requests to fail mid-run. Fixed.
+- **Immoweb: no more failures mid-run** — requests no longer start failing partway through a run. Fixed.
 - **Instagram Posts: CSRF token invalidated by API calls** — CSRF token was being dropped after certain API responses, causing authentication failures. Fixed.
 - **Leboncoin Listing Status: failed checks** — some status checks failed. Fixed.
-- **PAP: TLS failures on datacenter proxy** — proxy-related SSL errors now trigger an automatic retry.
+- **PAP: connection errors retried** — a connection error now triggers an automatic retry instead of failing the task.
 
 </Update>

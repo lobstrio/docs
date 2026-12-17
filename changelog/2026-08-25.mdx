@@ -13,8 +13,8 @@ description: "API updates shipped August 25, 2026"
 - **Yelp Search Export: `min_star_rating` and `min_reviews` filters** — two new paid-filter parameters let you restrict results to businesses with a minimum star rating (e.g. `4.0`) or a minimum review count.
 
 ### Fixed
-- **Reddit Scraper: comments-fetch 403 recovery** — retry backoff is now applied to `ClientError` responses so transient 403s on comment fetches clear within the same run instead of stalling.
-- **Sales Navigator (all scrapers): proxy country preservation** — the account proxy country is now correctly kept when rotating to a new proxy on connection retries, preventing country-mismatch blocks.
-- **Facebook Pages Search Export: account safety** — stopped burning the connected account on detail fetches; also fixed an anonymous-cookie leak when merging sessions back.
+- **Reddit Scraper: comments recovery** — comments Reddit refuses for a moment are now tried again, after a pause, within the same run instead of stalling.
+- **Sales Navigator (all scrapers): the account's country is kept** — a retried connection now keeps the country set for the account, as every other call of the account does.
+- **Facebook Pages Search Export: account safety** — detail pages are now read without the connected account, which spares it; also fixed a session issue.
 
 </Update>

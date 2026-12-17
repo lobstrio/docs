@@ -17,10 +17,10 @@ Facebook now serves category pages (`/marketplace/<city>/<category>/`) from its 
 
 **A run's automatic resumes last**
 
-A run gets 3 automatic resumes after a pause on site or proxy failures. The workers of one run paused together counted 3 pauses within seconds, and the next worker ended the run in error. Pauses less than 5 minutes apart now count as one. And a scraper that keeps pausing itself on the same failures ends the run in error after 48 hours in a row, instead of pausing for days.
+A run gets 3 automatic resumes after a pause on site or network failures. The workers of one run paused together counted 3 pauses within seconds, and the next worker ended the run in error. Pauses less than 5 minutes apart now count as one. And a scraper that keeps pausing itself on the same failures ends the run in error after 48 hours in a row, instead of pausing for days.
 
 **Leboncoin Boutiques: a page Leboncoin answers with an error is asked again**
 
-Leboncoin sometimes answers a boutiques directory with an error page in place of its stores; the task failed. It is now asked again through another exit.
+Leboncoin sometimes answers a boutiques directory with an error page in place of its stores; the task failed. It is now asked again.
 
 </Update>

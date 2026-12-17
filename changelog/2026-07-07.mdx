@@ -13,10 +13,10 @@ description: "API updates shipped July 7, 2026"
 - **Leboncoin: vehicle detail fields** — extracted `mileage`, `regdate`, `fuel`, `gearbox`, `critair`, `issuance_date`, `condition`, `brand`, `model`, `vehicule_color`, `doors`, `seats`, `horse_power_din`, `horse_power`, `cubic_capacity`, `cycle_type`, and `cycle_licence` directly from listing details for vehicle category listings.
 
 ### Fixed
-- **Reddit: 403 cookie handshake** — fixed Chrome version mismatch in the cookie handshake flow that caused 403 errors on Reddit scraping runs.
+- **Reddit: refused requests** — fixed the requests Reddit refused at the start of some scraping runs.
 - **Trustpilot Reviews: bad URL handling** — malformed or redirected Trustpilot URLs no longer crash the scraper; they are now detected and skipped with an error log.
 - **Realtor: too-long error** — fixed an issue where overly long listing descriptions triggered a field truncation error.
-- **Google Maps Reviews: browser improvements** — switched to SmartProxy datacenter pool and CurlCffiBrowser for improved response consistency and 100% owner response rate.
+- **Google Maps Reviews: more consistent results** — reviews come back more consistently, and every owner response is now returned.
 - **Sales Navigator Leads: removed `fetch_since`** — the `fetch_since` and `fetch_since_timezone` parameters have been removed from the backend; they are no longer supported.
 
 </Update>

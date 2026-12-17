@@ -15,7 +15,7 @@ description: "API updates shipped June 30, 2026"
 - **Google Maps Reviews: translated text extraction** — the `translated_text` and `original_text` fields were using incorrect field index offsets; both are now extracted correctly.
 - **Instagram Post Comments: cookie expiration** — expired session cookies now trigger a re-authentication instead of failing the run. Fixed.
 - **SeLoger: missing title and description on some listings** — `title`, `description`, `dpe`, and `bedrooms_count` were absent on results from classified-search paths. Fixed.
-- **Facebook Group Posts: session invalidation on proxy change** — runs using multiple accounts no longer rotate the proxy mid-session, preventing unexpected logouts. Fixed.
+- **Facebook Group Posts: no more unexpected logouts** — runs using multiple accounts no longer get logged out mid-session. Fixed.
 - **Sales Navigator Companies: stale search parameter crash** — an expired `recentSearchParam` no longer causes a permanent 500 error; it is refreshed automatically. Fixed.
 
 </Update>

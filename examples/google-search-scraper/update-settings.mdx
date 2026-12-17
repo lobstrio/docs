@@ -24,7 +24,7 @@ Set these parameters in the `params` object:
 | --- | --- | --- |
 | **max_pages** | integer | Maximum search result pages to crawl per keyword. Google limits to ~300-400 total results. The scraper always requests 10 results per page and paginates. |
 | **max_unique_results_per_run** | integer | Maximum number of unique results retrieved across all tasks in the entire run. Leave empty for unlimited. |
-| **country** | string | Sets IP origin country and Google domain (e.g., `google.fr` for France). Default: `United States` |
+| **country** | string | Sets the search's country and Google domain (e.g., `google.fr` for France). Default: `United States` |
 | **location** | string | Geographic bias for results (state, city). Use Get Geolocation to find valid values. |
 | **language** | string | Language for search results. Defaults to English for the chosen country. |
 | **collect_shopping_results** | boolean | Also collect the Google Shopping results for each keyword (first page, up to 40 products): seller, price, rating, reviews and image. Uses the same country, language and location as the search. Billed at 1 credit per shopping result. Default: `false` |

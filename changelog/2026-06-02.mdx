@@ -8,7 +8,7 @@ description: "API updates shipped June 2, 2026"
 ### Improved
 - **Instagram scrapers rebuilt** — Instagram Posts, Instagram Profile, and Instagram Reels scrapers have all been rebuilt to work with Instagram's current API. Single-post URLs are now also handled correctly in the Posts scraper.
 - **Credit endpoints: `status` and `is_deleted` fields** — `/v1/squids/{hash}/credits` rows now include a `status` field showing the run's final state. `/v1/credits/squids` rows now include an `is_deleted` flag and retain deleted squids in the list for 30 days.
-- **Reddit Scraper: improved reliability** — a 403 now retries on a new proxy.
+- **Reddit Scraper: improved reliability** — a refused request is now tried again instead of failing the task.
 
 ### Fixed
 - **`fetch_since`: seconds precision in absolute dates** — absolute `fetch_since` values that include seconds (e.g. `2026-05-01 12:00:00`) are now parsed and validated correctly.
@@ -18,9 +18,9 @@ description: "API updates shipped June 2, 2026"
 - **YouTube Channel Emails: page parsing fixed** — `ytInitialData` is now extracted from the full page body rather than an XPath text node, fixing failures on recent page layouts.
 - **SeLoger: preserve `annonce_id`** — listings whose detail page JSON omits the ID field no longer lose their `annonce_id`.
 - **ParuVendu: handle 404 on list pages** — 404 responses on paginated list pages are now handled gracefully.
-- **PAP: retry on connection timeouts** — proxy-related connection timeouts now trigger an automatic retry with a fresh proxy.
+- **PAP: retry on connection timeouts** — a connection timeout now triggers an automatic retry.
 - **Leboncoin Auto Message Sender: daily quota lock corrected** — the message rate-limit cooldown was being applied for the wrong duration. It is now correctly locked for 24 hours to match the documented daily limit.
-- **Yelp Reviews & Yelp Search: Cloudflare tunnel errors handled** — 521–524 proxy tunnel errors from Cloudflare now trigger an automatic retry instead of failing the task.
+- **Yelp Reviews & Yelp Search: server errors handled** — when Yelp's servers do not answer, the request is now retried automatically instead of failing the task.
 - **Idealista: more reliable** — fixed requests that failed on Idealista's current site.
 
 </Update>
