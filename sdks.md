@@ -86,6 +86,8 @@ lobstr catalog google maps
 lobstr balance
 ```
 
+For a terminal without Python or Node.js, the [CLI](/cli) is one binary with the same `run`, a sign-in without a key, your accounts and your AI apps.
+
 ## Agent frameworks
 
 The [MCP server](/agents)'s tools for an agent written in code: `lobstr_find_operations`, `lobstr_get_operation` and `lobstr_run_operation`, and one tool per operation if you name them.

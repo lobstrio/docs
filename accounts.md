@@ -11,7 +11,13 @@ Only your own accounts: there is no pool of bought or shared ones, and nothing r
 
 ## Connect one
 
-Log in to the site in your browser, copy its cookies (a cookie editor's export works as it is), and send them:
+From a terminal, when you are signed in to the site in Chrome, the [CLI](/cli#connect-an-account) connects it in one command, with nothing to copy:
+
+```bash
+lobstr accounts connect x
+```
+
+Or send the cookies yourself: log in to the site in your browser, copy its cookies (a cookie editor's export works as it is), and send them:
 
 ```bash
 curl https://api.lobstr.io/v2/accounts \

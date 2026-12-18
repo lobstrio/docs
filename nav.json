@@ -9,6 +9,7 @@
             "index",
             "quickstart",
             "sdks",
+            "cli",
             "authentication"
           ]
         },
